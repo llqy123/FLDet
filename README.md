@@ -2,7 +2,7 @@
 ✨Foreground-Generalized RPN and Language-Guided Visual Augmentation for Open-Vocabulary Object Detection
 </h2>
 
-This repository is the official implementation of [**Foreground-Generalized RPN and Language-Guided Visual Augmentation for Open-Vocabulary Object Detection**](https://dl.acm.org/doi/10.1145/3746027.3754501) accepted by [**ACM MM 2026**](https://2026.acmmm.org/).      
+This repository is the official implementation of [**Foreground-Generalized RPN and Language-Guided Visual Augmentation for Open-Vocabulary Object Detection**](https://dl.acm.org/doi/10.1145/3767308.3834985) accepted by [**ACM MM 2026**](https://2026.acmmm.org/).      
 > Qiuyu Liang, Yongqiang Zhang*  
 
 ## 📦 Installation
